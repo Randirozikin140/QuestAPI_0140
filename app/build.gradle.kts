@@ -41,6 +41,7 @@ dependencies {
     implementation(libs.androidx.activity.compose)
     implementation(libs.androidx.compose.material3)
 
+    implementation(libs.lifecycle.viewmodel.compose)
 
 
     implementation(libs.androidx.compose.ui)
